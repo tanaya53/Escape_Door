@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - Music Exploration</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .navbar {
+            background-color: #007bff;
+        }
+        .navbar-brand, .navbar-nav .nav-link {
+            color: #fff !important;
+        }
+        .navbar-nav .nav-link:hover {
+            color: #dcdcdc !important;
+        }
+        .profile-header {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 5px solid #0069d9;
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            margin-top: -75px;
+        }
+        .profile-info {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .profile-info h4 {
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #007bff;
+        }
+        .profile-info p {
+            font-size: 14px;
+            color: #777;
+        }
+        .profile-actions {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .profile-actions .btn {
+            margin-right: 10px;
+            transition: transform 0.3s ease;
+        }
+        .profile-actions .btn:hover {
+            transform: scale(1.1);
+        }
+        .song-card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .song-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+        .song-title {
+            font-weight: bold;
+            color: #007bff;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        .song-description {
+            font-size: 14px;
+            color: #777;
+        }
+        audio {
+            width: 100%;
+            margin-top: 15px;
+        }
+        .container {
+            max-width: 1000px;
+        }
+        .profile-container {
+            margin-top: 40px;
+        }
+        .song-container {
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">Music Exploration</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Profile</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Log Out</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Profile Header Section -->
+<div class="profile-header">
+    <img src="https://via.placeholder.com/150" alt="User Profile Picture" class="profile-img">
+    <h2>John Doe</h2>
+    <p>Music Lover | Song Creator | Passionate about Relaxing Tunes</p>
+</div>
+
+<!-- Profile Info -->
+<div class="container profile-container">
+    <div class="row">
+        <div class="col-md-6 mx-auto">
+            <div class="profile-info">
+                <h4>User Information</h4>
+                <p><strong>Email:</strong> john.doe@example.com</p>
+                <p><strong>Bio:</strong> I love creating and listening to soothing music. I believe music is the best way to relax and unwind after a long day.</p>
+
+                <!-- Edit and Save Buttons -->
+                <div class="profile-actions">
+                    <button class="btn btn-warning">Edit Profile</button>
+                    <button class="btn btn-success">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- User's Song List -->
+<div class="container song-container">
+    <h4 class="text-center">My Songs</h4>
+    <div class="row">
+        <!-- Song 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="song-card">
+                <img src="https://via.placeholder.com/300" alt="Song 1" class="profile-img">
+                <h4 class="song-title">Song Title 1</h4>
+                <p class="song-description">Artist Name - Relaxing Music</p>
+                <audio controls>
+                    <source src="song1.mp3" type="audio/mp3">
+                    Your browser does not support the audio element.
+                </audio>
+                <div class="buttons mt-3">
+                    <a href="song1.mp3" class="btn btn-primary" download>Download</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Song 2 -->
+        <div class="col-md-4 mb-4">
+            <div class="song-card">
+                <img src="https://via.placeholder.com/300" alt="Song 2" class="profile-img">
+                <h4 class="song-title">Song Title 2</h4>
+                <p class="song-description">Artist Name - Calm and Peaceful</p>
+                <audio controls>
+                    <source src="song2.mp3" type="audio/mp3">
+                    Your browser does not support the audio element.
+                </audio>
+                <div class="buttons mt-3">
+                    <a href="song2.mp3" class="btn btn-primary" download>Download</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Song 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="song-card">
+                <img src="https://via.placeholder.com/300" alt="Song 3" class="profile-img">
+                <h4 class="song-title">Song Title 3</h4>
+                <p class="song-description">Artist Name - Mind Healing</p>
+                <audio controls>
+                    <source src="song3.mp3" type="audio/mp3">
+                    Your browser does not support the audio element.
+                </audio>
+                <div class="buttons mt-3">
+                    <a href="song3.mp3" class="btn btn-primary" download>Download</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

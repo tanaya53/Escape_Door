@@ -1,0 +1,112 @@
+/* CSS for Door Opening Effect */
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(120deg, #1e3c72, #2a5298);
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+}
+
+.door-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.door {
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    background-color: #222;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.8);
+    transition: transform 1.5s ease-in-out;
+    z-index: 10;
+}
+
+.left-door {
+    left: 0;
+    transform-origin: right center;
+}
+
+.right-door {
+    right: 0;
+    transform-origin: left center;
+}
+
+.left-door {
+    animation: openLeftDoor 1.5s ease-in-out forwards;
+}
+
+.right-door {
+    animation: openRightDoor 1.5s ease-in-out forwards;
+}
+
+.content {
+    position: absolute;
+    text-align: center;
+    color: #fff;
+    z-index: 5;
+    visibility: hidden;
+    opacity: 0;
+    animation: fadeInContent 1.5s ease-in-out 1.5s forwards;
+}
+
+.content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.content p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.content .btn {
+    background-color: #007bff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+.content .btn:hover {
+    background-color: #0056b3;
+}
+
+/* Animations */
+@keyframes openLeftDoor {
+    from {
+        transform: rotateY(0);
+    }
+    to {
+        transform: rotateY(-90deg);
+    }
+}
+
+@keyframes openRightDoor {
+    from {
+        transform: rotateY(0);
+    }
+    to {
+        transform: rotateY(90deg);
+    }
+}
+
+@keyframes fadeInContent {
+    from {
+        visibility: visible;
+        opacity: 0;
+    }
+    to {
+        visibility: visible;
+        opacity: 1;
+    }
+}

@@ -1,0 +1,113 @@
+/* General Styles */
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: 900;
+  font-style: italic;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #545c64;
+    padding: 1rem;
+    transition: all 0.3s;
+}
+
+.navbar .nav-link {
+    color: #fff;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #00aaff;
+}
+
+h2 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Artists Section */
+#artists {
+    background-color: #f9f9f9;
+    padding: 50px 0;
+}
+
+#artists .card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#artists .card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+#artists .card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+#artists .card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#artists .card-text {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+#albums {
+    background-color: #f9f9f9;
+    padding: 50px 0;
+}
+
+#albums .card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#albums .card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+#albums .card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+#albums .card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#albums .card-text {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.footer {
+    background-color: #212529;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.footer a {
+    color: #00aaff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer a:hover {
+    color: #fff;
+}
+
